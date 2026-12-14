@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Crazy Mei -> Doorless Labs</title>
+  <script>
+    (function () {
+      var p = window.location.pathname || "/";
+      if (p.indexOf("/explainer-video") === 0 || p.indexOf("/stickman-video-director") === 0) {
+        window.location.replace("https://doorlessai.github.io" + p + window.location.search + window.location.hash);
+      } else {
+        window.location.replace("https://github.com/doorlessai");
+      }
+    })();
+  </script>
+  <meta http-equiv="refresh" content="0; url=https://github.com/doorlessai" />
+</head>
+<body>
+  <p>Studio moved to <a href="https://github.com/doorlessai">Doorless Labs (github.com/doorlessai)</a></p>
+</body>
+</html>
